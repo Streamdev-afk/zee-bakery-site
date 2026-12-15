@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu · Zee Signature Bakes</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo">Zee Signature Bakes</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="about.html">About</a>
+      <a href="showroom.html">Showroom</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Fresh from the oven</p>
+      <h1>Our Full Menu</h1>
+      <p>Cakes, pastries, shawarma, and more — baked daily in Sapele.</p>
+    </div>
+  </section>
+
+  <section class="filters">
+    <div class="wrap">
+      <div class="tabs" role="group">
+        <button class="tab active" data-filter="all">All</button>
+        <button class="tab" data-filter="cakes">🎂 Cakes</button>
+        <button class="tab" data-filter="breads">🍞 Breads</button>
+        <button class="tab" data-filter="pastries">🥐 Pastries</button>
+        <button class="tab" data-filter="snacks">🌯 Snacks</button>
+      </div>
+      <input type="search" id="search" placeholder="Search for donuts, pie, shawarma...">
+    </div>
+  </section>
+
+  <section class="menu-grid">
+    <div class="wrap">
+      <div class="grid" id="grid">
+        <!-- Items injected by JS -->
+      </div>
+      <p id="empty" class="hidden">No items found. Try a different search!</p>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <p>&copy; 2026 Zee Signature Bakes. Made with love.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
